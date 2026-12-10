@@ -1,6 +1,6 @@
 # JSON & jq for DevOps: Tame Any JSON
 
-Video: coming soon on https://www.youtube.com/@DevOpsForAllHQ
+Video: https://youtu.be/LwcLCjl1--I
 Watch the video, then come back here.
 
 ## What you'll learn

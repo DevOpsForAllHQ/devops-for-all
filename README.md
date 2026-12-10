@@ -22,7 +22,7 @@ Watch the videos in this order. Each one builds on the ones before it.
 | 07 | Bash Scripting for DevOps: Zero to Real Automation | [Watch](https://youtu.be/g65gIrPy-lA) | [07-bash-scripting](07-bash-scripting/) |
 | 08 | Python for DevOps: Zero to Real Automation | [Watch](https://youtu.be/hxvL8u5UIgw) | [08-python](08-python/) |
 | 09 | YAML for DevOps: The Easy Way | [Watch](https://youtu.be/5p-CsFVszfQ) | [09-yaml](09-yaml/) |
-| 10 | JSON & jq for DevOps: Tame Any JSON | Coming soon | [10-json-jq](10-json-jq/) |
+| 10 | JSON & jq for DevOps: Tame Any JSON | [Watch](https://youtu.be/LwcLCjl1--I) | [10-json-jq](10-json-jq/) |
 | 11 | Vim & nano for DevOps: Never Get Stuck Again | Coming soon | [11-vim-nano](11-vim-nano/) |
 
 ## How to use this repository
