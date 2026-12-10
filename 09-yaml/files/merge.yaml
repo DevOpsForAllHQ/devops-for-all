@@ -1,0 +1,11 @@
+x-defaults: &defaults
+  image: coffee-shop:1.9
+  restart: always
+
+services:
+  web:
+    <<: *defaults
+    container_name: shop-web
+  worker:
+    <<: *defaults
+    restart: on-failure

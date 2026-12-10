@@ -1,0 +1,4 @@
+Espresso      2.50
+Cappuccino    3.50
+Latte         3.80
+Mocha         4.20

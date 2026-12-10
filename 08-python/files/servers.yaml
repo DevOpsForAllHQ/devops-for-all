@@ -1,0 +1,14 @@
+# servers.yaml: what the health check looks at
+disk:
+  path: /
+  limit: 95
+process: cron
+servers:
+  - name: shop
+    url: http://localhost:8080/status
+  - name: orders
+    url: http://localhost:8080/orders
+  - name: reports
+    url: http://localhost:8081/status
+  - name: inventory
+    url: http://localhost:8080/servers

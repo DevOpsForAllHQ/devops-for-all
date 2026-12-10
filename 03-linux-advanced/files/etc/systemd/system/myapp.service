@@ -1,0 +1,15 @@
+[Unit]
+Description=My web API
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=myapp
+WorkingDirectory=/opt/myapp
+Environment=PORT=8080
+ExecStart=/opt/myapp/bin/myapp
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

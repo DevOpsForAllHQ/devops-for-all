@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:1.27
+    environment:
+      COUNTRY: NO
+      DEBUG: yes
+      VERSION: 1.10
+      MODE: 010

@@ -1,0 +1,7 @@
+ports: [80, 443]
+labels: {env: prod, tier: web}
+matrix:
+  - [linux, arm64]
+  - [linux, amd64]
+nothing: []
+nobody: {}

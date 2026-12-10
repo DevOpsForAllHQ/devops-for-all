@@ -1,0 +1,11 @@
+- name: Show what Ansible reads
+  hosts: localhost
+  gather_facts: false
+  vars:
+    country: NO
+    debug: yes
+    version: 1.10
+  tasks:
+    - name: Print the three values
+      ansible.builtin.debug:
+        msg: "{{ country }}, {{ debug }}, {{ version }}"

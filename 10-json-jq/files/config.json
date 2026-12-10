@@ -1,0 +1,5 @@
+{
+  "image": "shop:1.4",
+  "replicas": 2,
+  "debug": false
+}

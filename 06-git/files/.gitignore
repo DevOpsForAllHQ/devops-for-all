@@ -1,0 +1,6 @@
+# private notes and secrets
+notes.txt
+.env
+# logs and build output
+*.log
+build/

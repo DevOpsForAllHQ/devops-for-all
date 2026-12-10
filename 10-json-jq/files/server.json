@@ -1,0 +1,9 @@
+{
+  "name": "web-1",
+  "port": 8080,
+  "load": 0.75,
+  "online": true,
+  "owner": null,
+  "tags": ["prod", "eu"],
+  "disk": {"size_gb": 100, "used_gb": 71}
+}

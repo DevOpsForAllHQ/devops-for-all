@@ -1,0 +1,8 @@
+# shop.yaml: settings for the online shop
+name: coffee-shop
+version: 1.9
+countries:
+  - SE
+  - DK
+  - FI
+  - NO

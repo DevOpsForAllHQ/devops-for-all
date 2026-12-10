@@ -1,0 +1,8 @@
+plain: hello world
+url: http://example.com:8080/shop
+note: open until six # not on Sunday
+tag: #1 seller
+best: "#1 seller"
+title: "Shop: the sequel"
+glob: "*.log"
+empty: ""

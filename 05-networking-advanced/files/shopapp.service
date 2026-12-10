@@ -1,0 +1,13 @@
+[Unit]
+Description=Shop demo app
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+EnvironmentFile=/etc/default/shopapp
+ExecStart=/usr/bin/python3 /opt/shopapp/app.py
+User=nobody
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

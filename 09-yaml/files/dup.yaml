@@ -1,0 +1,4 @@
+name: coffee-shop
+port: 8080
+replicas: 3
+port: 9090

@@ -1,0 +1,18 @@
+stages:
+  - test
+  - deploy
+
+lint:
+  stage: test
+  image: python:3.12
+  script:
+    - pip install yamllint
+    - yamllint .
+
+deploy:
+  stage: deploy
+  script: |
+    echo "Deploying to production"
+    ./deploy.sh production
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"

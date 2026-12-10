@@ -1,0 +1,5 @@
+{"ts":"09:00:01","level":"info","msg":"shop started"}
+{"ts":"09:00:07","level":"warn","msg":"slow db: 900 ms"}
+{"ts":"09:00:09","level":"error","msg":"db-2 timeout"}
+{"ts":"09:00:12","level":"info","msg":"order 1001 paid"}
+{"ts":"09:00:15","level":"error","msg":"web-2 no reply"}

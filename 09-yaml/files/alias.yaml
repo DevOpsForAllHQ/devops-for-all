@@ -1,0 +1,5 @@
+defaults: &defaults
+  image: coffee-shop:1.9
+  restart: always
+web: *defaults
+worker: *defaults

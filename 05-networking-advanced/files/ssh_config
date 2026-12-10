@@ -1,0 +1,8 @@
+Host bastion
+    HostName 10.0.1.30
+    User ubuntu
+
+Host db-01
+    HostName 10.0.2.50
+    User ubuntu
+    ProxyJump bastion

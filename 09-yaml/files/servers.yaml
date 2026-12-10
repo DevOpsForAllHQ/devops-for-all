@@ -1,0 +1,10 @@
+servers:
+  - name: web-1
+    role: web
+    ports: [80, 443]
+  - name: web-2
+    role: web
+    ports: [80, 443]
+  - name: db-1
+    role: db
+    ports: [5432]

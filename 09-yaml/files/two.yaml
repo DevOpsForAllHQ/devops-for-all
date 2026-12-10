@@ -1,0 +1,6 @@
+---
+kind: Deployment
+name: shop
+---
+kind: Service
+name: shop

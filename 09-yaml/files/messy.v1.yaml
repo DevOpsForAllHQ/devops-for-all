@@ -1,0 +1,7 @@
+name: shop
+port: 8080  
+country: NO
+name: store
+items:
+  - coffee
+  - tea

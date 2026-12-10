@@ -1,0 +1,5 @@
+# app.yaml: shop settings
+app:
+  name: shop
+  replicas: 2
+	port: 8080

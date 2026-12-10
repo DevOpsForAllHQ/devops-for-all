@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""shop-deploy: the lab's stand-in for the shop's deploy script.
+Reads the config with PyYAML (yaml.safe_load) and opens the shop
+in every market whose code is in the `countries` list."""
+import sys
+
+import yaml
+
+MARKETS = ["SE", "DK", "FI", "NO"]
+
+path = sys.argv[1] if len(sys.argv) > 1 else "shop.yaml"
+with open(path, encoding="utf-8") as f:
+    cfg = yaml.safe_load(f)
+
+print(f"Deploying {cfg['name']} from {path}")
+for market in MARKETS:
+    state = "open" if market in cfg["countries"] else "CLOSED"
+    print(f"  {market}  shop {state}")
+print("Deploy finished: 0 errors")

@@ -1,0 +1,6 @@
+# one web server
+name: web-1
+port: 8080
+tags:
+  - web
+  - prod

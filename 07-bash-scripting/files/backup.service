@@ -1,0 +1,7 @@
+[Unit]
+Description=Nightly backup of the coffee site
+
+[Service]
+Type=oneshot
+User=sara
+ExecStart=/home/sara/scripts/backup.sh /home/sara/site

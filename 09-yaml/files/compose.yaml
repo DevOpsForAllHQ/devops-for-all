@@ -1,0 +1,16 @@
+services:
+  web:
+    image: nginx:1.27
+    ports:
+      - "8080:80"
+    environment:
+      SHOP_COUNTRY: "NO"
+      SHOP_DEBUG: "false"
+    depends_on:
+      - db
+  db:
+    image: postgres:17
+    volumes:
+      - db-data:/var/lib/postgresql/data
+volumes:
+  db-data:

@@ -1,0 +1,8 @@
+# types.yaml: one value of each kind
+name: web-1      # string
+port: 8080       # integer
+load: 0.75       # float
+online: true     # boolean
+owner: null      # null: no value
+backup: ~        # null again
+notes:

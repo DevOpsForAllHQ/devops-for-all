@@ -1,0 +1,1 @@
+max ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart webapp

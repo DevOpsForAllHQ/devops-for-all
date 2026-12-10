@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "myapp listening on :$PORT"
+exec python3 -m http.server "$PORT"

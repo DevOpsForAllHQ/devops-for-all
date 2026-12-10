@@ -1,0 +1,5 @@
+server:
+  name: web-1
+  tls:
+    enabled: true
+   port: 443

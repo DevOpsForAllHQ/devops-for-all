@@ -1,0 +1,18 @@
+{
+  "Reservations": [
+    {
+      "Instances": [
+        {
+          "InstanceId": "i-0123456789abcdef0",
+          "State": {"Code": 16, "Name": "running"},
+          "PrivateIpAddress": "192.0.2.21"
+        },
+        {
+          "InstanceId": "i-0123456789abcdef1",
+          "State": {"Code": 80, "Name": "stopped"},
+          "PrivateIpAddress": "192.0.2.22"
+        }
+      ]
+    }
+  ]
+}

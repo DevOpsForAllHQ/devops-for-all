@@ -1,0 +1,6 @@
+script: |
+  echo "Building"
+  make build
+about: >
+  A small shop
+  that sells coffee.
