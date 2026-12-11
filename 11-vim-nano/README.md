@@ -4,14 +4,14 @@ Video: https://youtu.be/ysLHj5Ak1cI
 Watch the video, then come back here.
 
 ## What you'll learn
-- **Opening**: two in the morning, `git commit` opens Vim, typed letters vanish and Ctrl+C won't quit; the way out is Esc, `:q!`, Enter. Why git, cron, sudo and Kubernetes all drop you into a terminal editor.
-- **Chapter 1: nano: The Quick Fix**: the help bar (^ is Ctrl, M- is Alt), save with Ctrl+O, exit with Ctrl+X, search, cut and paste, undo, line numbers, and what an unwritable file looks like.
-- **Chapter 2: Vim: Modes and Getting Out**: why typing scrambles your text, `i` and Esc, `:w` `:q` `:wq` `:x` `ZZ` `:q!`, the E37, E45 and E212 messages, and the swap file screen (E325).
-- **Chapter 3: Moving Around**: `h j k l`, `w b e`, `0 ^ $`, `gg G`, `:42`, search with `/` `n` `N`, `*` and `%`.
-- **Chapter 4: Editing Like You Mean It**: `x`, `dd`, `yy`, `p`, `u` and Ctrl+R, `o`, `A`, `cw`, `ciw`, `D`, the dot, counts, Visual mode, indent and join.
-- **Chapter 5: Real DevOps Edits**: find and replace with `:%s`, YAML with spaces, pasting into Vim, `sudoedit`, `:w !sudo tee`, `visudo` and its syntax check, `crontab -e`, git commit messages, and choosing your editor with `EDITOR`, `VISUAL`, `select-editor` and `update-alternatives`.
-- **Chapter 6: Traps and Rescue**: Ctrl+S freezes the terminal, Caps Lock, recording by accident, Ctrl+Z, Windows line endings, the missing final newline, `vimtutor`, and the one-line rescue.
-- **Wrapping Up**: nano or Vim? Both. The cheat sheet for both editors and a checklist before you save a config.
+- **0:00 Opening**: two in the morning, `git commit` opens Vim, typed letters vanish and Ctrl+C won't quit; the way out is Esc, `:q!`, Enter. Why git, cron, sudo and Kubernetes all drop you into a terminal editor.
+- **3:37 Chapter 1: nano: The Quick Fix**: the help bar (^ is Ctrl, M- is Alt), save with Ctrl+O, exit with Ctrl+X, search, cut and paste, undo, line numbers, and what an unwritable file looks like.
+- **6:54 Chapter 2: Vim: Modes and Getting Out**: why typing scrambles your text, `i` and Esc, `:w` `:q` `:wq` `:x` `ZZ` `:q!`, the E37, E45 and E212 messages, and the swap file screen (E325).
+- **11:34 Chapter 3: Moving Around**: `h j k l`, `w b e`, `0 ^ $`, `gg G`, `:42`, search with `/` `n` `N`, `*` and `%`.
+- **13:59 Chapter 4: Editing Like You Mean It**: `x`, `dd`, `yy`, `p`, `u` and Ctrl+R, `o`, `A`, `cw`, `ciw`, `D`, the dot, counts, Visual mode, indent and join.
+- **17:31 Chapter 5: Real DevOps Edits**: find and replace with `:%s`, YAML with spaces, pasting into Vim, `sudoedit`, `:w !sudo tee`, `visudo` and its syntax check, `crontab -e`, git commit messages, and choosing your editor with `EDITOR`, `VISUAL`, `select-editor` and `update-alternatives`.
+- **24:33 Chapter 6: Traps and Rescue**: Ctrl+S freezes the terminal, Caps Lock, recording by accident, Ctrl+Z, Windows line endings, the missing final newline, `vimtutor`, and the one-line rescue.
+- **28:23 Wrapping Up**: nano or Vim? Both. The cheat sheet for both editors and a checklist before you save a config.
 
 ## The lab
 
