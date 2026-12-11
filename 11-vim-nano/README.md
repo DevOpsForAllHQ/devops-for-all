@@ -1,6 +1,6 @@
 # Vim & nano for DevOps: Never Get Stuck Again
 
-Video: coming soon on https://www.youtube.com/@DevOpsForAllHQ
+Video: https://youtu.be/ysLHj5Ak1cI
 Watch the video, then come back here.
 
 ## What you'll learn
