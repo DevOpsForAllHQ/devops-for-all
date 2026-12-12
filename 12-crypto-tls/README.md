@@ -1,6 +1,6 @@
 # Did AI Just Break the Internet's Lock? HTTPS, RSA & Bitcoin vs the Quantum Deadline
 
-Video: coming soon on the channel.
+Video: https://youtu.be/zTQpK_N7lnU
 Watch the video, then come back here.
 
 ## What you'll learn
